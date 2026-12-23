@@ -1,4 +1,4 @@
-const whatsappNumber = "+20XXXXXXXXXX";
+const whatsappNumber = "+201067463792";
 const whatsappMessage = "مرحباً، أود الاستفسار عن منتجات وطلبات الجملة.";
 
 const grid = document.querySelector("#product-grid");
