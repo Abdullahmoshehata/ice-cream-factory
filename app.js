@@ -1,4 +1,4 @@
-const whatsappNumber = "201000000000";
+const whatsappNumber = "+20XXXXXXXXXX";
 const whatsappMessage = "مرحباً، أود الاستفسار عن منتجات وطلبات الجملة.";
 
 const grid = document.querySelector("#product-grid");
@@ -8,7 +8,7 @@ const menuToggle = document.querySelector(".menu-toggle");
 const nav = document.querySelector("#site-nav");
 
 function makeWhatsAppUrl() {
-  return `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+  return `https://wa.me/${whatsappNumber.replace(/^\+/, "")}?text=${encodeURIComponent(whatsappMessage)}`;
 }
 
 function renderProducts(products, filter = "all") {
