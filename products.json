@@ -1,0 +1,65 @@
+{
+  "products": [
+    {
+      "name": "كوب فانيليا كريمي",
+      "description": "فانيليا ناعمة بطعم كلاسيكي محبوب",
+      "category": "cups",
+      "categoryLabel": "أكواب",
+      "illustration": "🍦",
+      "background": "#f8e8c8",
+      "badge": "الأكثر طلباً"
+    },
+    {
+      "name": "كوب شوكولاتة",
+      "description": "شوكولاتة غنية لكل محبي الكاكاو",
+      "category": "cups",
+      "categoryLabel": "أكواب",
+      "illustration": "🍫",
+      "background": "#eed7c8",
+      "badge": ""
+    },
+    {
+      "name": "عبوة عائلية فراولة",
+      "description": "نكهة الفراولة المنعشة لكل العيلة",
+      "category": "family",
+      "categoryLabel": "عبوات عائلية",
+      "illustration": "🍓",
+      "background": "#f7dfe0",
+      "badge": "مناسبة للمشاركة"
+    },
+    {
+      "name": "عبوة عائلية مانجو",
+      "description": "مانجو بطعم صيفي ولون مبهج",
+      "category": "family",
+      "categoryLabel": "عبوات عائلية",
+      "illustration": "🥭",
+      "background": "#f8e7bd",
+      "badge": ""
+    },
+    {
+      "name": "آيس كريم على عود",
+      "description": "تغطيسة شوكولاتة وقرمشة لذيذة",
+      "category": "sticks",
+      "categoryLabel": "آيس كريم على عود",
+      "illustration": "🍡",
+      "background": "#e9e3d5",
+      "badge": "اختيار مميز"
+    },
+    {
+      "name": "عود فراولة",
+      "description": "خفيف ومنعش في أي وقت",
+      "category": "sticks",
+      "categoryLabel": "آيس كريم على عود",
+      "illustration": "🍓",
+      "background": "#f6dce0",
+      "badge": ""
+    }
+  ],
+  "flavors": [
+    { "name": "فانيليا", "description": "الكلاسيكية المحبوبة", "color": "#e6c681" },
+    { "name": "شوكولاتة", "description": "غنية وكريمية", "color": "#8c5843" },
+    { "name": "فراولة", "description": "حلوة ومنعشة", "color": "#e77c8c" },
+    { "name": "مانجو", "description": "فاكهية ومبهجة", "color": "#edb94f" },
+    { "name": "مكس التوت", "description": "مزيج بطعم مختلف", "color": "#9a789f" }
+  ]
+}
