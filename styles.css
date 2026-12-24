@@ -265,3 +265,30 @@ h1, h2, p { margin-top: 0; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+/* Ice boy theme */
+:root {
+  color-scheme: dark;
+  --ink: #eef4ff;
+  --muted: #a9b6cc;
+  --cream: #05070d;
+  --paper: #0b1120;
+  --pink: #5b8def;
+  --deep-pink: #4c8dff;
+  --green: #0d2150;
+  --line: #1f2c47;
+}
+.site-nav, .hero-note, .flavors-copy > p, .filter-button { color: #b8c4da; }
+.button-primary { background: #1d4ed8; box-shadow: 0 9px 20px #1d4ed840; }
+.button-primary:hover { background: #1e40af; }
+.button-dark, .filter-button.is-active, .filter-button:hover { background: #1d4ed8; border-color: #1d4ed8; color: #fff; }
+.button-dark:hover { background: #1e40af; }
+.brand-mark { background: #1d4ed8; }
+.hero-sun { background: #0d1b3d; }
+.hero-orbit, .hero-caption { border-color: #27406e; }
+.flavors-section, .site-footer { background: #000; }
+.flavor-board, .contact-card { background: #0b1120; border-color: #1f2c47; box-shadow: 10px 10px 0 #0d2150; }
+.flavor-board-heading, .flavor-list li:not(.loading-message) { border-color: #1f2c47; }
+.contact-section { background: #05070d; }
+.value-icon, .value-icon-peach, .contact-icon { background: #0d2150; color: #8ab4ff; }
+.about-picture { background: linear-gradient(145deg, #1e3a8a, #0d2150, #000); }
+.wholesale-circle { background: #16337a; }
